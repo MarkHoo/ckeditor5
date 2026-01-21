@@ -12,7 +12,7 @@
   "type": "module",
   "main": "src/index.ts",
   "dependencies": {
-    "lodash-es": "4.17.21"
+    "lodash-es": "4.17.23"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-build-classic": "40.2.0",
