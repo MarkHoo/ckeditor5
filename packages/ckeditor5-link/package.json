@@ -14,7 +14,7 @@
   "main": "src/index.ts",
   "dependencies": {
     "@ckeditor/ckeditor5-ui": "40.2.0",
-    "ckeditor5": "40.2.0",
+    "ckeditor5": "47.6.0",
     "lodash-es": "4.17.21"
   },
   "devDependencies": {
