@@ -15,7 +15,7 @@
   "dependencies": {
     "ckeditor5": "40.2.0",
     "blurhash": "2.0.5",
-    "lodash-es": "4.17.21"
+    "lodash-es": "4.18.1"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-autosave": "40.2.0",
